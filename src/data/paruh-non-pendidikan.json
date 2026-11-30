@@ -2,8 +2,8 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Non Dinas Pendidikan",
     "period": "2026",
-    "generated_at": "30 November 2026, 09:50 WITA",
-    "source_updated_at": "30 November 2026, 08:41 WITA",
+    "generated_at": "30 November 2026, 11:33 WITA",
+    "source_updated_at": "30 November 2026, 11:22 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
@@ -13,11 +13,11 @@
     "ratio": 92.64,
     "province": {
       "total": 4540,
-      "processed": 4348,
-      "ratio": 95.77
+      "processed": 4372,
+      "ratio": 96.3
     },
     "unit_count": 23,
-    "unregistered": 372,
+    "unregistered": 373,
     "unit_status_counts": {
       "lengkap": 16,
       "sebagian": 4,
@@ -196,7 +196,7 @@
     {
       "unit": "Belum teridentifikasi",
       "reason": "Berkas Excel tidak sesuai template",
-      "count": 74
+      "count": 73
     },
     {
       "unit": "Belum teridentifikasi",
@@ -206,7 +206,7 @@
     {
       "unit": "Belum teridentifikasi",
       "reason": "Tanpa lampiran Excel (hanya PDF/tautan)",
-      "count": 42
+      "count": 40
     },
     {
       "unit": "DINAS KEARSIPAN DAN PERPUSTAKAAN",

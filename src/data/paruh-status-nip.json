@@ -2,18 +2,18 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 09:50 WITA",
-    "source_updated_at": "30 November 2026, 08:41 WITA",
+    "generated_at": "30 November 2026, 11:33 WITA",
+    "source_updated_at": "30 November 2026, 11:22 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total_master": 4540,
-    "valid": 4339,
+    "valid": 4363,
     "needs_fix": 31,
-    "not_submitted": 170,
+    "not_submitted": 146,
     "needs_confirmation": 0,
     "active_findings": 276,
-    "fixed_findings": 1699
+    "fixed_findings": 1700
   },
   "by_defect": [
     {
@@ -48,8 +48,8 @@
       "code": "unregistered_ni",
       "label": "NIP tidak terdaftar",
       "active": 79,
-      "fixed": 84,
-      "total": 163
+      "fixed": 85,
+      "total": 164
     },
     {
       "code": "numeric_cell_ni",
@@ -76,8 +76,8 @@
     {
       "name": "SMK",
       "active": 123,
-      "fixed": 595,
-      "total": 718
+      "fixed": 596,
+      "total": 719
     },
     {
       "name": "Unit induk Dinas Pendidikan",
@@ -103,8 +103,8 @@
       "key": "Pendidikan",
       "label": "Pendidikan",
       "active": 233,
-      "fixed": 1557,
-      "total": 1790
+      "fixed": 1558,
+      "total": 1791
     },
     {
       "key": "Non-Pendidikan",

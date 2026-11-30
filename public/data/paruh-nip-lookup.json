@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 09:50 WITA",
-    "source_updated_at": "30 November 2026, 08:41 WITA",
+    "generated_at": "30 November 2026, 11:33 WITA",
+    "source_updated_at": "30 November 2026, 11:22 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -1456,12 +1456,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "197301072022211004",
@@ -2906,16 +2906,16 @@
     {
       "nip": "197505212025211058",
       "nama": "AGUSTINUS DULA",
-      "nama_berkas": "",
+      "nama_berkas": "AGUSTINUS DULA,S.Pd ,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 KOTA KOMBA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "197505262021212002",
@@ -5048,12 +5048,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "197804282022212012",
@@ -5140,12 +5140,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "197806192025211064",
@@ -5694,12 +5694,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "197901232025211012",
@@ -7432,12 +7432,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198004222025212034",
@@ -12682,6 +12682,20 @@
       "received_on": "2026-11-24"
     },
     {
+      "nip": "198306192022212015",
+      "nama": "YATI ASNAT FORA",
+      "nama_berkas": "YATI ASNAT FORA, S.Pd.K., Gr",
+      "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
+      "satuan_kerja": "SLBN LOBALAIN - DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
+      "jenjang": "Tidak diketahui",
+      "status": "not_paruh",
+      "errors": [],
+      "fixed_errors": [],
+      "active_details": [],
+      "fixed_details": [],
+      "received_on": "2026-11-30"
+    },
+    {
       "nip": "198306192025212068",
       "nama": "AGUSTINA LUNGA BALLY",
       "nama_berkas": "AGUSTINA LUNGA BALLY,SE",
@@ -16104,16 +16118,16 @@
     {
       "nip": "198411102025212132",
       "nama": "NOVITA BESSIE",
-      "nama_berkas": "",
+      "nama_berkas": "Novita Bessie, S.Pd., Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198411112025211147",
@@ -17652,12 +17666,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198506012025212109",
@@ -19664,16 +19678,16 @@
     {
       "nip": "198602182025212075",
       "nama": "SELFINA THONAK",
-      "nama_berkas": "",
+      "nama_berkas": "Selfina Thonak, S.Si., Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198602192025211080",
@@ -21012,16 +21026,16 @@
     {
       "nip": "198607272025212170",
       "nama": "ESTER YULINDA FEOH",
-      "nama_berkas": "",
+      "nama_berkas": "Ester Yulinda Feoh, S.Si., Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198607282025212030",
@@ -24176,16 +24190,16 @@
     {
       "nip": "198704022025212151",
       "nama": "ADRIANA BLEGUR",
-      "nama_berkas": "",
+      "nama_berkas": "Adriana Blegur, S.Pi.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198704022025212154",
@@ -25663,12 +25677,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198707182025211146",
@@ -26045,6 +26059,20 @@
       "received_on": "2026-11-24"
     },
     {
+      "nip": "198708102022211015",
+      "nama": "ERWIN TAUMBOY",
+      "nama_berkas": "ERWIN TAUMBOY, S.Pd.,Gr",
+      "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
+      "satuan_kerja": "SLBN LOBALAIN - DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
+      "jenjang": "Tidak diketahui",
+      "status": "not_paruh",
+      "errors": [],
+      "fixed_errors": [],
+      "active_details": [],
+      "fixed_details": [],
+      "received_on": "2026-11-30"
+    },
+    {
       "nip": "198708102025211053",
       "nama": "ANDERIAS EDISON KETTI",
       "nama_berkas": "Andreas Edison Ketti",
@@ -26075,16 +26103,16 @@
     {
       "nip": "198708112025212125",
       "nama": "ARTINI",
-      "nama_berkas": "",
+      "nama_berkas": "Artini, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198708112025212128",
@@ -41385,12 +41413,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199002262025212143",
@@ -45611,16 +45639,16 @@
     {
       "nip": "199011052025211161",
       "nama": "VINSENSIUS BAYO",
-      "nama_berkas": "",
+      "nama_berkas": "VINSENSIUS BAYO,S.Pd,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 KOTA KOMBA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199011072025211130",
@@ -51433,16 +51461,16 @@
     {
       "nip": "199110112025212154",
       "nama": "RATNA A. GERE",
-      "nama_berkas": "",
+      "nama_berkas": "Ratna A. Gere, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199110112025212156",
@@ -53811,16 +53839,16 @@
     {
       "nip": "199203072025211158",
       "nama": "IGNATIUS LOYOLA SUTRADIO",
-      "nama_berkas": "",
+      "nama_berkas": "IGNATIUS LOYOLA SUTRADIO,S.AP",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 KOTA KOMBA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199203072025212175",
@@ -61306,12 +61334,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "jenjang": "Unit induk Dinas Pendidikan",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199306032025212184",
@@ -61422,16 +61450,16 @@
     {
       "nip": "199306072025212196",
       "nama": "MARIA HERDIANA JUN",
-      "nama_berkas": "",
+      "nama_berkas": "MARIA HERDIANA JUN,S.Pd,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 KOTA KOMBA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199306082025212187",
@@ -66173,16 +66201,16 @@
     {
       "nip": "199405182025211131",
       "nama": "YAKOB MASI BAPA",
-      "nama_berkas": "",
+      "nama_berkas": "Yakob Masi Bapa, S.PI.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199405182025212186",
@@ -66251,16 +66279,16 @@
     {
       "nip": "199405212025212167",
       "nama": "HARTATI BANA",
-      "nama_berkas": "",
+      "nama_berkas": "Hartati Bana, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199405222025212147",
@@ -68773,16 +68801,16 @@
     {
       "nip": "199410222025212166",
       "nama": "YENI THONAK",
-      "nama_berkas": "",
+      "nama_berkas": "Yeni Thonak, S.Pd., Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SLBN LOBALAIN",
       "jenjang": "SLB",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199410232025212030",
@@ -81636,16 +81664,16 @@
     {
       "nip": "199705042025212119",
       "nama": "HASNA L. BING BARA",
-      "nama_berkas": "",
+      "nama_berkas": "Hasna L. Bingbara",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199705052025211150",
@@ -85536,16 +85564,16 @@
     {
       "nip": "199806272025212114",
       "nama": "NUR SYAIDAH A. RESI",
-      "nama_berkas": "",
+      "nama_berkas": "Nur Syaidah A. Resi, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN KAYANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199806282025212122",
@@ -86526,6 +86554,30 @@
       "active_details": [],
       "fixed_details": [],
       "received_on": "2026-11-20"
+    },
+    {
+      "nip": "199826272025212114",
+      "nama": "Nur Syaidah A. Resi, S.Pd.,Gr",
+      "nama_berkas": "",
+      "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
+      "satuan_kerja": "SMKN KAYANG",
+      "jenjang": "Tidak diketahui",
+      "status": "needs_fix",
+      "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
+        {
+          "code": "unregistered_ni",
+          "raw": "199826272025212114",
+          "detail": "NIP tidak ditemukan pada data master PPPK"
+        }
+      ],
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199901012025211129",
