@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 11:33 WITA",
-    "source_updated_at": "30 November 2026, 11:22 WITA",
+    "generated_at": "30 November 2026, 18:39 WITA",
+    "source_updated_at": "30 November 2026, 18:05 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -6492,12 +6492,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 5 ELAR",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "197910082025211078",
@@ -17040,16 +17040,16 @@
     {
       "nip": "198503182025211115",
       "nama": "MARKUS SONO",
-      "nama_berkas": "",
+      "nama_berkas": "MARKUS SONO,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 5 ELAR",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198503202025211119",
@@ -20895,7 +20895,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198607122025212141",
@@ -21494,7 +21494,7 @@
     {
       "nip": "198608272025212102",
       "nama": "ADRIANA YUDITA SON",
-      "nama_berkas": "Adriana Yudita Son, S.Pd., Gr",
+      "nama_berkas": "Adriana Yudita Son, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN PAISANAUNU",
       "jenjang": "SMK",
@@ -26357,15 +26357,23 @@
     {
       "nip": "198708312025211109",
       "nama": "GREGORIUS ANUNUT",
-      "nama_berkas": "Grehgorius Anunut, S.Pd",
+      "nama_berkas": "Gregorius Anunut, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN MUTIS EBAN",
       "jenjang": "SMA",
       "status": "valid",
       "errors": [],
-      "fixed_errors": [],
+      "fixed_errors": [
+        "duplicate_ni_diff_name"
+      ],
       "active_details": [],
-      "fixed_details": [],
+      "fixed_details": [
+        {
+          "code": "duplicate_ni_diff_name",
+          "raw": "198708312025211109",
+          "detail": "NIP ganda; versi terbaru: Gregorius Anunut, S.Pd"
+        }
+      ],
       "received_on": "2026-11-27"
     },
     {
@@ -27439,16 +27447,16 @@
     {
       "nip": "198711052025212143",
       "nama": "EMIRINCIANA TASLULU",
-      "nama_berkas": "",
+      "nama_berkas": "Emirinciana Taslulu, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN PAISANAUNU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198711052025212147",
@@ -27461,15 +27469,17 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "19871105 202521 2 147",
           "detail": "setelah spasi dihapus: 198711052025212147"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-26"
     },
     {
@@ -31729,16 +31739,16 @@
     {
       "nip": "198808012025211171",
       "nama": "ARDIFIANUS CIUMAN",
-      "nama_berkas": "",
+      "nama_berkas": "Ardifianus Ciuman, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN MUTIS EBAN",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198808022025212142",
@@ -31907,15 +31917,17 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "198808122025211171",
           "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-27"
     },
     {
@@ -33737,16 +33749,16 @@
     {
       "nip": "198811302025211130",
       "nama": "VITALIS JEBARUS",
-      "nama_berkas": "",
+      "nama_berkas": "VITALIS JEBARUS,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 5 ELAR",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198812042025212130",
@@ -36973,7 +36985,7 @@
     {
       "nip": "198906062025212246",
       "nama": "GRADULFA DORI BRIA",
-      "nama_berkas": "Gradulfa Dori Bria, S.Pd.Gr",
+      "nama_berkas": "Gradulfa Dori Bria, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN PAISANAUNU",
       "jenjang": "SMK",
@@ -40514,7 +40526,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-11-30"
     },
     {
       "nip": "198912292025211146",
@@ -42648,7 +42660,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199005012025211141",
@@ -50861,7 +50873,7 @@
     {
       "nip": "199109052025212126",
       "nama": "FEBIANTI HOAR",
-      "nama_berkas": "Febianti Hoar, S.Pd., Gr",
+      "nama_berkas": "Febianti Hoar, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN PAISANAUNU",
       "jenjang": "SMK",
@@ -58668,6 +58680,28 @@
       "received_on": "2026-11-05"
     },
     {
+      "nip": "199212242025212000",
+      "nama": "Siti Jewia, S.Pd",
+      "nama_berkas": "",
+      "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
+      "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
+      "jenjang": "Tidak diketahui",
+      "status": "needs_fix",
+      "errors": [
+        "trailing_000_ni"
+      ],
+      "fixed_errors": [],
+      "active_details": [
+        {
+          "code": "trailing_000_ni",
+          "raw": "199212242025212000",
+          "detail": ""
+        }
+      ],
+      "fixed_details": [],
+      "received_on": "2026-11-30"
+    },
+    {
       "nip": "199212242025212144",
       "nama": "HERMANINAN NATALIA KUE",
       "nama_berkas": "HERMANINAN NATALIA KUE, S.Pd.",
@@ -59276,16 +59310,16 @@
     {
       "nip": "199302032025211119",
       "nama": "ALFONSUS ABAR",
-      "nama_berkas": "",
+      "nama_berkas": "ALFONSUS ABAR,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 5 ELAR",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199302042025211138",
@@ -59384,6 +59418,20 @@
       "active_details": [],
       "fixed_details": [],
       "received_on": "2026-11-22"
+    },
+    {
+      "nip": "199302102025211139",
+      "nama": "ANDI ALFRED RUDIANTO BANUNAEK",
+      "nama_berkas": "",
+      "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
+      "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
+      "jenjang": "Unit induk Dinas Pendidikan",
+      "status": "not_submitted",
+      "errors": [],
+      "fixed_errors": [],
+      "active_details": [],
+      "fixed_details": [],
+      "received_on": ""
     },
     {
       "nip": "199302112025211127",
@@ -62129,24 +62177,24 @@
     },
     {
       "nip": "199307292025212137",
-      "nama": "Anri Anastasia Wea Laha, S.Pd",
-      "nama_berkas": "",
+      "nama": "ANRI ANASTASIA WEA LAHA",
+      "nama_berkas": "Anri Anastasia Wea Laha, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 AESESA",
-      "jenjang": "Tidak diketahui",
-      "status": "needs_fix",
-      "errors": [
-        "unregistered_ni"
+      "jenjang": "SMK",
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
+        "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
-          "code": "unregistered_ni",
+          "code": "non_numeric_ni",
           "raw": "19930729 202521 2 137",
-          "detail": "setelah spasi dihapus: 199307292025212137"
+          "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-26"
     },
     {
@@ -65577,16 +65625,16 @@
     {
       "nip": "199404142025212242",
       "nama": "YULITA MELEN",
-      "nama_berkas": "",
+      "nama_berkas": "YULITA MELEN,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 5 ELAR",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199404152025211188",
@@ -73134,16 +73182,16 @@
     {
       "nip": "199507162025212158",
       "nama": "VINSENSIA HALIFA INDAH",
-      "nama_berkas": "",
+      "nama_berkas": "VINSENSIA HALIFA INDAH,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 5 ELAR",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199507172025212217",
@@ -82648,16 +82696,16 @@
     {
       "nip": "199708082025212165",
       "nama": "ASMAWATI",
-      "nama_berkas": "",
+      "nama_berkas": "ASMAWATI,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "jenjang": "Unit induk Dinas Pendidikan",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-11-30"
     },
     {
       "nip": "199708092025212136",

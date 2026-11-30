@@ -2,19 +2,19 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Dinas Pendidikan dan Kebudayaan",
     "period": "2026",
-    "generated_at": "30 November 2026, 11:33 WITA",
-    "source_updated_at": "30 November 2026, 11:22 WITA",
+    "generated_at": "30 November 2026, 18:38 WITA",
+    "source_updated_at": "30 November 2026, 18:05 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
-    "total": 4377,
-    "processed": 4221,
-    "belum": 156,
-    "ratio": 96.44,
+    "total": 4379,
+    "processed": 4231,
+    "belum": 148,
+    "ratio": 96.62,
     "province": {
-      "total": 4540,
-      "processed": 4372,
-      "ratio": 96.3
+      "total": 4542,
+      "processed": 4382,
+      "ratio": 96.48
     },
     "unit_count": 2,
     "unregistered": 373,
@@ -24,23 +24,23 @@
     {
       "name": "SMA",
       "total": 2901,
-      "processed": 2825,
-      "belum": 76,
-      "ratio": 97.38
+      "processed": 2832,
+      "belum": 69,
+      "ratio": 97.62
     },
     {
       "name": "SMK",
-      "total": 1084,
-      "processed": 1040,
-      "belum": 44,
-      "ratio": 95.94
+      "total": 1085,
+      "processed": 1042,
+      "belum": 43,
+      "ratio": 96.04
     },
     {
       "name": "Unit induk Dinas Pendidikan",
-      "total": 232,
-      "processed": 199,
+      "total": 233,
+      "processed": 200,
       "belum": 33,
-      "ratio": 85.78
+      "ratio": 85.84
     },
     {
       "name": "SLB",
@@ -60,10 +60,10 @@
   "units": [
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
-      "total": 4376,
-      "processed": 4220,
-      "belum": 156,
-      "ratio": 96.44
+      "total": 4378,
+      "processed": 4230,
+      "belum": 148,
+      "ratio": 96.62
     },
     {
       "unit": "CABANG DINAS PENDIDIKAN WILAYAH VI, KELAS A, MELIPUTI WILAYAH KERJA KABUPATEN MANGGARAI TIMUR, KABUPATEN MANGGARAI DAN KABUPATEN MANGGARAI BARAT DI RUTENG",
@@ -76,10 +76,10 @@
   "satuan_kerja": [
     {
       "name": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
-      "total": 232,
-      "processed": 199,
+      "total": 233,
+      "processed": 200,
       "belum": 33,
-      "ratio": 85.78,
+      "ratio": 85.84,
       "invalid": 1
     },
     {
@@ -1155,6 +1155,14 @@
       "invalid": 0
     },
     {
+      "name": "SMKN 1 AESESA",
+      "total": 10,
+      "processed": 9,
+      "belum": 1,
+      "ratio": 90.0,
+      "invalid": 0
+    },
+    {
       "name": "SMKN 1 ILE APE",
       "total": 10,
       "processed": 10,
@@ -1432,14 +1440,6 @@
       "processed": 9,
       "belum": 0,
       "ratio": 100.0,
-      "invalid": 0
-    },
-    {
-      "name": "SMKN 1 AESESA",
-      "total": 9,
-      "processed": 8,
-      "belum": 1,
-      "ratio": 88.89,
       "invalid": 0
     },
     {
@@ -2669,9 +2669,9 @@
     {
       "name": "SMAN 5 ELAR",
       "total": 6,
-      "processed": 0,
-      "belum": 6,
-      "ratio": 0.0,
+      "processed": 6,
+      "belum": 0,
+      "ratio": 100.0,
       "invalid": 0
     },
     {
@@ -2709,9 +2709,9 @@
     {
       "name": "SMAN MUTIS EBAN",
       "total": 6,
-      "processed": 5,
-      "belum": 1,
-      "ratio": 83.33,
+      "processed": 6,
+      "belum": 0,
+      "ratio": 100.0,
       "invalid": 0
     },
     {
@@ -3413,9 +3413,9 @@
     {
       "name": "SMKN PAISANAUNU",
       "total": 5,
-      "processed": 4,
-      "belum": 1,
-      "ratio": 80.0,
+      "processed": 5,
+      "belum": 0,
+      "ratio": 100.0,
       "invalid": 0
     },
     {
@@ -4836,7 +4836,7 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "reason": "NIP tidak valid (1 baris)",
-      "count": 19
+      "count": 17
     },
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
@@ -4846,7 +4846,7 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "reason": "NIP tidak valid (2 baris)",
-      "count": 8
+      "count": 6
     },
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",

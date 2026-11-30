@@ -2,18 +2,18 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 11:33 WITA",
-    "source_updated_at": "30 November 2026, 11:22 WITA",
+    "generated_at": "30 November 2026, 18:39 WITA",
+    "source_updated_at": "30 November 2026, 18:05 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
-    "total_master": 4540,
-    "valid": 4363,
+    "total_master": 4542,
+    "valid": 4373,
     "needs_fix": 31,
-    "not_submitted": 146,
+    "not_submitted": 138,
     "needs_confirmation": 0,
-    "active_findings": 276,
-    "fixed_findings": 1700
+    "active_findings": 271,
+    "fixed_findings": 1707
   },
   "by_defect": [
     {
@@ -27,8 +27,8 @@
       "code": "non_numeric_ni",
       "label": "NIP bukan angka",
       "active": 66,
-      "fixed": 1245,
-      "total": 1311
+      "fixed": 1246,
+      "total": 1312
     },
     {
       "code": "wrong_length_ni",
@@ -40,16 +40,16 @@
     {
       "code": "trailing_000_ni",
       "label": "NIP berakhiran 000",
-      "active": 83,
+      "active": 84,
       "fixed": 215,
-      "total": 298
+      "total": 299
     },
     {
       "code": "unregistered_ni",
       "label": "NIP tidak terdaftar",
-      "active": 79,
-      "fixed": 85,
-      "total": 164
+      "active": 73,
+      "fixed": 90,
+      "total": 163
     },
     {
       "code": "numeric_cell_ni",
@@ -62,28 +62,28 @@
       "code": "duplicate_ni_diff_name",
       "label": "NIP ganda beda nama",
       "active": 0,
-      "fixed": 108,
-      "total": 108
+      "fixed": 109,
+      "total": 109
     }
   ],
   "by_jenjang": [
     {
       "name": "SMA",
-      "active": 92,
-      "fixed": 892,
-      "total": 984
+      "active": 91,
+      "fixed": 894,
+      "total": 985
     },
     {
       "name": "SMK",
-      "active": 123,
-      "fixed": 596,
+      "active": 118,
+      "fixed": 601,
       "total": 719
     },
     {
       "name": "Unit induk Dinas Pendidikan",
-      "active": 1,
+      "active": 2,
       "fixed": 40,
-      "total": 41
+      "total": 42
     },
     {
       "name": "Satuan kerja lainnya",
@@ -102,9 +102,9 @@
     {
       "key": "Pendidikan",
       "label": "Pendidikan",
-      "active": 233,
-      "fixed": 1558,
-      "total": 1791
+      "active": 228,
+      "fixed": 1565,
+      "total": 1793
     },
     {
       "key": "Non-Pendidikan",
