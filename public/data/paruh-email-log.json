@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 17:00 WITA",
-    "source_updated_at": "01 Desember 2026, 15:35 WITA",
+    "generated_at": "01 Desember 2026, 17:30 WITA",
+    "source_updated_at": "01 Desember 2026, 17:05 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -64,6 +64,38 @@
       "mixed_unit_count": 1
     },
     {
+      "id": "dfbbc734d03f",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T17:03:43+08:00",
+      "sender_email": "darsybatuk17@gmail.com",
+      "outcome": "nip",
+      "reasons": [
+        "nip",
+        "unregistered_ni"
+      ],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 1,
+      "fixed_findings": 0,
+      "findings": [
+        {
+          "code": "unregistered_ni",
+          "active": 1,
+          "fixed": 0
+        }
+      ],
+      "invalid_nips": [
+        {
+          "nip": "199512232025211117",
+          "defects": [
+            "unregistered_ni"
+          ]
+        }
+      ],
+      "mixed_unit_count": 0
+    },
+    {
       "id": "d1307a5b3939",
       "received_on": "2026-12-01",
       "received_at": "2026-12-01T11:13:46+08:00",
@@ -77,6 +109,38 @@
       "fixed_findings": 0,
       "findings": [],
       "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "bc6dc00e9b60",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T17:05:24+08:00",
+      "sender_email": "darsybatuk17@gmail.com",
+      "outcome": "nip",
+      "reasons": [
+        "nip",
+        "unregistered_ni"
+      ],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 1,
+      "fixed_findings": 0,
+      "findings": [
+        {
+          "code": "unregistered_ni",
+          "active": 1,
+          "fixed": 0
+        }
+      ],
+      "invalid_nips": [
+        {
+          "nip": "199512232025211117",
+          "defects": [
+            "unregistered_ni"
+          ]
+        }
+      ],
       "mixed_unit_count": 0
     },
     {
@@ -174,6 +238,38 @@
           "nip": "19910401202521158",
           "defects": [
             "wrong_length_ni"
+          ]
+        }
+      ],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "513a4e029271",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T17:05:51+08:00",
+      "sender_email": "darsybatuk17@gmail.com",
+      "outcome": "nip",
+      "reasons": [
+        "nip",
+        "unregistered_ni"
+      ],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 1,
+      "fixed_findings": 0,
+      "findings": [
+        {
+          "code": "unregistered_ni",
+          "active": 1,
+          "fixed": 0
+        }
+      ],
+      "invalid_nips": [
+        {
+          "nip": "199512232025211117",
+          "defects": [
+            "unregistered_ni"
           ]
         }
       ],
