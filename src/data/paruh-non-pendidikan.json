@@ -2,8 +2,8 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Non Dinas Pendidikan",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 15:30 WITA",
-    "source_updated_at": "01 Desember 2026, 15:13 WITA",
+    "generated_at": "01 Desember 2026, 16:00 WITA",
+    "source_updated_at": "01 Desember 2026, 15:35 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
@@ -13,8 +13,8 @@
     "ratio": 93.87,
     "province": {
       "total": 4542,
-      "processed": 4403,
-      "ratio": 96.94
+      "processed": 4408,
+      "ratio": 97.05
     },
     "unit_count": 23,
     "unregistered": 410,

@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 15:30 WITA",
-    "source_updated_at": "01 Desember 2026, 15:13 WITA",
+    "generated_at": "01 Desember 2026, 16:00 WITA",
+    "source_updated_at": "01 Desember 2026, 15:35 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -3400,16 +3400,16 @@
     {
       "nip": "197509242025212020",
       "nama": "MARIA IMAKULATA LIMAT",
-      "nama_berkas": "",
+      "nama_berkas": "MARIA IMAKULATA LIMAT, A.Ma.Pust.",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 LABUAN BAJO",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "197509272025211047",
@@ -18054,16 +18054,16 @@
     {
       "nip": "198409232025212070",
       "nama": "TEKLA JUITA",
-      "nama_berkas": "",
+      "nama_berkas": "TEKLA JUITA, S.I.Pust.",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 LABUAN BAJO",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198409242025212087",
@@ -36193,16 +36193,16 @@
     {
       "nip": "198810082025212140",
       "nama": "FELISITAS LUJU",
-      "nama_berkas": "",
+      "nama_berkas": "FELISITAS LUJU,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 LABUAN BAJO",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198810092025212129",
@@ -65580,16 +65580,16 @@
     {
       "nip": "199306042025211131",
       "nama": "BONEVASIUS HENDRA",
-      "nama_berkas": "",
+      "nama_berkas": "BONEVASIUS HENDRA,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 LABUAN BAJO",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199306052025211056",
@@ -69533,16 +69533,16 @@
     {
       "nip": "199403152025211184",
       "nama": "KLEMENS TRIWANARA PUTRA",
-      "nama_berkas": "",
+      "nama_berkas": "KLEMENS TRI WANARA PUTRA, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 LABUAN BAJO",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199403152025212171",

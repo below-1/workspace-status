@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 15:30 WITA",
-    "source_updated_at": "01 Desember 2026, 15:13 WITA",
+    "generated_at": "01 Desember 2026, 16:00 WITA",
+    "source_updated_at": "01 Desember 2026, 15:35 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -107,6 +107,22 @@
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 0,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "92e5434ff2de",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T15:35:26+08:00",
+      "sender_email": "emeliasaragih16@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 5,
       "active_findings": 0,
       "fixed_findings": 0,
       "findings": [],
