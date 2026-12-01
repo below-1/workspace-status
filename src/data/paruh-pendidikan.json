@@ -2,8 +2,8 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Dinas Pendidikan dan Kebudayaan",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 15:00 WITA",
-    "source_updated_at": "01 Desember 2026, 14:50 WITA",
+    "generated_at": "01 Desember 2026, 15:30 WITA",
+    "source_updated_at": "01 Desember 2026, 15:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
@@ -17,7 +17,7 @@
       "ratio": 96.94
     },
     "unit_count": 2,
-    "unregistered": 409,
+    "unregistered": 410,
     "satuan_kerja_count": 594
   },
   "jenjang": [
@@ -4836,7 +4836,7 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "reason": "NIP tidak valid (1 baris)",
-      "count": 15
+      "count": 16
     },
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",

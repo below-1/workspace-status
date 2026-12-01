@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 15:00 WITA",
-    "source_updated_at": "01 Desember 2026, 14:50 WITA",
+    "generated_at": "01 Desember 2026, 15:30 WITA",
+    "source_updated_at": "01 Desember 2026, 15:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -8657,7 +8657,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-21"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198007042025211015",
@@ -17323,7 +17323,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-21"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198405312021211000",
@@ -52141,6 +52141,28 @@
       "received_on": ""
     },
     {
+      "nip": "19910401202521158",
+      "nama": "Aprianto Domu Kilimandu, A.Md.kep",
+      "nama_berkas": "",
+      "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
+      "satuan_kerja": "SMAN 1 KAMBERA",
+      "jenjang": "Tidak diketahui",
+      "status": "needs_fix",
+      "errors": [
+        "wrong_length_ni"
+      ],
+      "fixed_errors": [],
+      "active_details": [
+        {
+          "code": "wrong_length_ni",
+          "raw": "19910401202521158",
+          "detail": "length=17"
+        }
+      ],
+      "fixed_details": [],
+      "received_on": "2026-12-01"
+    },
+    {
       "nip": "199104012025212193",
       "nama": "MARIA YANTI JUAN TANU",
       "nama_berkas": "Maria Yanti Juan Tanu, S.Pd",
@@ -68374,7 +68396,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-21"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199312152025212165",
@@ -69118,7 +69140,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-21"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199402092025211120",
@@ -72748,7 +72770,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-21"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199409292025212157",
@@ -81776,7 +81798,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-21"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199604272025212155",

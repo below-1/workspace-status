@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status rekapitulasi data evaluasi PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 15:00 WITA",
-    "source_updated_at": "01 Desember 2026, 14:50 WITA",
+    "generated_at": "01 Desember 2026, 15:30 WITA",
+    "source_updated_at": "01 Desember 2026, 15:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
@@ -11,7 +11,7 @@
     "processed": 4403,
     "belum": 139,
     "ratio": 96.94,
-    "unregistered": 409,
+    "unregistered": 410,
     "groups": [
       {
         "key": "pendidikan",
