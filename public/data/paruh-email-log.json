@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 18:00 WITA",
-    "source_updated_at": "01 Desember 2026, 17:05 WITA",
+    "generated_at": "01 Desember 2026, 18:30 WITA",
+    "source_updated_at": "01 Desember 2026, 18:15 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -93,6 +93,24 @@
           ]
         }
       ],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "dcfe8d383b99",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T18:15:13+08:00",
+      "sender_email": "smknmuriabang19@gmail.com",
+      "outcome": "template",
+      "reasons": [
+        "template"
+      ],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 0,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
