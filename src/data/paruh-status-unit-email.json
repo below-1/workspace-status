@@ -2,13 +2,13 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 14:34 WITA",
-    "source_updated_at": "01 Desember 2026, 13:54 WITA",
+    "generated_at": "01 Desember 2026, 15:00 WITA",
+    "source_updated_at": "01 Desember 2026, 14:50 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
-    "emails": 1633,
-    "failed": 653,
+    "emails": 1634,
+    "failed": 654,
     "valid_files": 980,
     "active_nip_emails": 65,
     "active_findings": 196,
@@ -30,8 +30,8 @@
     {
       "code": "template",
       "label": "Excel tidak sesuai template",
-      "count": 346,
-      "ratio": 21.19
+      "count": 347,
+      "ratio": 21.24
     },
     {
       "code": "nip",
@@ -43,16 +43,16 @@
       "code": "pdf",
       "label": "PDF tidak valid",
       "count": 78,
-      "ratio": 4.78
+      "ratio": 4.77
     }
   ],
   "by_week": [
     {
       "period": "2026-11-30",
-      "emails": 32,
-      "failed": 11,
+      "emails": 33,
+      "failed": 12,
       "valid": 21,
-      "ratio": 65.62
+      "ratio": 63.64
     },
     {
       "period": "2026-11-23",

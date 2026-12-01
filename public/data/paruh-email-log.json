@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 14:34 WITA",
-    "source_updated_at": "01 Desember 2026, 13:54 WITA",
+    "generated_at": "01 Desember 2026, 15:00 WITA",
+    "source_updated_at": "01 Desember 2026, 14:50 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -94,6 +94,24 @@
       "findings": [],
       "invalid_nips": [],
       "mixed_unit_count": 16
+    },
+    {
+      "id": "a06d745c327b",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T14:50:28+08:00",
+      "sender_email": "islandruteng@gmail.com",
+      "outcome": "template",
+      "reasons": [
+        "template"
+      ],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 0,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
     },
     {
       "id": "8ed0cbdabfab",
