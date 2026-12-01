@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 11:14 WITA",
-    "source_updated_at": "01 Desember 2026, 11:13 WITA",
+    "generated_at": "01 Desember 2026, 14:16 WITA",
+    "source_updated_at": "01 Desember 2026, 13:54 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -753,7 +753,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "197101122021210002",
@@ -2180,16 +2180,16 @@
     {
       "nip": "197312302025211064",
       "nama": "YOH ABU",
-      "nama_berkas": "",
+      "nama_berkas": "Yoh Abu,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 BOLENG",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "197312312025211390",
@@ -11821,7 +11821,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198203172025212000",
@@ -13771,7 +13771,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198302162025211026",
@@ -17740,16 +17740,24 @@
     {
       "nip": "198407182025212095",
       "nama": "LINCE WONDA",
-      "nama_berkas": "",
+      "nama_berkas": "Lince Wonda, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 KODI",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
-      "fixed_errors": [],
+      "fixed_errors": [
+        "non_numeric_ni"
+      ],
       "active_details": [],
-      "fixed_details": [],
-      "received_on": ""
+      "fixed_details": [
+        {
+          "code": "non_numeric_ni",
+          "raw": "19840718 202521 2 095",
+          "detail": "NIP hanya boleh memuat angka"
+        }
+      ],
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198407192025211098",
@@ -24329,7 +24337,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198609042025211110",
@@ -25973,7 +25981,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198702092025212043",
@@ -27669,7 +27677,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198705132025212138",
@@ -28036,7 +28044,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198706082025211163",
@@ -31118,7 +31126,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198712162025212025",
@@ -31882,7 +31890,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198802062025211032",
@@ -33130,7 +33138,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198804242025212183",
@@ -33666,7 +33674,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198805282025211031",
@@ -34143,16 +34151,16 @@
     {
       "nip": "198806222025211134",
       "nama": "YOHANES JENALI",
-      "nama_berkas": "",
+      "nama_berkas": "Yohanes Jenali, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 BOLENG",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198806232025211128",
@@ -34672,7 +34680,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198807172025212207",
@@ -35048,7 +35056,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198808102025211262",
@@ -36902,7 +36910,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198811212025212119",
@@ -37078,7 +37086,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198812072025211035",
@@ -38466,7 +38474,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198903072025211154",
@@ -40962,7 +40970,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198907012025212185",
@@ -43173,16 +43181,16 @@
     {
       "nip": "198910232025211144",
       "nama": "YOHANES FONIRIN",
-      "nama_berkas": "",
+      "nama_berkas": "Yohanes Fonerin, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 BOLENG",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "198910242025211152",
@@ -45201,16 +45209,16 @@
     {
       "nip": "199003042025211147",
       "nama": "KASIMIR PELADAN",
-      "nama_berkas": "",
+      "nama_berkas": "Kasimir Peladan, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199003042025212147",
@@ -48139,16 +48147,24 @@
     {
       "nip": "199008202025211188",
       "nama": "ALFONSIUS JELISIMO",
-      "nama_berkas": "",
+      "nama_berkas": "Elisabet Ngamal, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 BOLENG",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
-      "fixed_errors": [],
+      "fixed_errors": [
+        "duplicate_ni_diff_name"
+      ],
       "active_details": [],
-      "fixed_details": [],
-      "received_on": ""
+      "fixed_details": [
+        {
+          "code": "duplicate_ni_diff_name",
+          "raw": "199008202025211188",
+          "detail": "NIP ganda; versi terbaru: Elisabet Ngamal, S. Pd"
+        }
+      ],
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199008202025212183",
@@ -48380,7 +48396,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199009032025212164",
@@ -49150,7 +49166,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199010182025212030",
@@ -49496,7 +49512,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199011132025211130",
@@ -50337,16 +50353,16 @@
     {
       "nip": "199012312025211370",
       "nama": "SEBASTIANUS BONI",
-      "nama_berkas": "",
+      "nama_berkas": "Sebastianus Boni, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199012312025212334",
@@ -50368,7 +50384,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199012312025212345",
@@ -51789,16 +51805,16 @@
     {
       "nip": "199103132025212171",
       "nama": "DEWIANTI BANA",
-      "nama_berkas": "",
+      "nama_berkas": "Dewianti Bana, S.Pd.,Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI TEREWENG",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199103142025211143",
@@ -52398,7 +52414,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199104142025212204",
@@ -53846,7 +53862,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199107042025212171",
@@ -55605,16 +55621,16 @@
     {
       "nip": "199110262025212139",
       "nama": "MARIA NOVIANA GANUT",
-      "nama_berkas": "",
+      "nama_berkas": "Maria Noviana Ganut, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 BOLENG",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199110272025211131",
@@ -56674,7 +56690,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199112312025211329",
@@ -56702,7 +56718,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199112312025211338",
@@ -56744,20 +56760,20 @@
         "unregistered_ni"
       ],
       "fixed_errors": [
-        "non_numeric_ni"
+        "non_numeric_ni",
+        "unregistered_ni"
       ],
-      "active_details": [
-        {
-          "code": "unregistered_ni",
-          "raw": "199113032025212171",
-          "detail": "NIP tidak ditemukan pada data master PPPK"
-        }
-      ],
+      "active_details": [],
       "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "*199113032025212171",
           "detail": "NIP hanya boleh memuat angka"
+        },
+        {
+          "code": "unregistered_ni",
+          "raw": "199113032025212171",
+          "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
       "received_on": "2026-11-25"
@@ -57617,16 +57633,16 @@
     {
       "nip": "199202262025211125",
       "nama": "FREDRIC NYANYI PORTANA LEDI",
-      "nama_berkas": "",
+      "nama_berkas": "Fredric Nyanyi Portana Ledi, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 LAMBOYA",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199202262025212153",
@@ -58509,7 +58525,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199204072025212029",
@@ -59510,16 +59526,16 @@
     {
       "nip": "199206062025211218",
       "nama": "PAULUS BENYAMIN",
-      "nama_berkas": "",
+      "nama_berkas": "Paulus Benyamin, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199206062025212255",
@@ -62750,17 +62766,19 @@
       "jenjang": "Tidak diketahui",
       "status": "needs_fix",
       "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
         "trailing_000_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "trailing_000_ni",
           "raw": "199212242025212000",
           "detail": ""
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-30"
     },
     {
@@ -62780,16 +62798,24 @@
     {
       "nip": "199212242025212146",
       "nama": "SITI SEWIA",
-      "nama_berkas": "",
+      "nama_berkas": "Dorotheana K.Sunarti, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "jenjang": "Unit induk Dinas Pendidikan",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
-      "fixed_errors": [],
+      "fixed_errors": [
+        "duplicate_ni_diff_name"
+      ],
       "active_details": [],
-      "fixed_details": [],
-      "received_on": ""
+      "fixed_details": [
+        {
+          "code": "duplicate_ni_diff_name",
+          "raw": "199212242025212146",
+          "detail": "NIP ganda; versi terbaru: Siti Jewia, S.Pd"
+        }
+      ],
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199212262025212155",
@@ -63261,7 +63287,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199301262025212023",
@@ -64279,7 +64305,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199303292025212173",
@@ -67811,7 +67837,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199311102025211042",
@@ -69620,7 +69646,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199403222025211106",
@@ -72042,7 +72068,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199408232025212151",
@@ -73280,7 +73306,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199411012025211117",
@@ -73832,7 +73858,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199412192025211117",
@@ -75207,16 +75233,16 @@
     {
       "nip": "199503082025211138",
       "nama": "YOHANIS GIOVANI",
-      "nama_berkas": "",
+      "nama_berkas": "Yohanis Giovani, S.M",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199503082025212145",
@@ -75914,7 +75940,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199504152025212214",
@@ -78415,7 +78441,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199509272025212138",
@@ -78720,7 +78746,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199510172025211121",
@@ -78803,16 +78829,16 @@
     {
       "nip": "199510202025212175",
       "nama": "YULIANA S. ARIANTI",
-      "nama_berkas": "",
+      "nama_berkas": "Yuliana S. Arianti, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199510212025211097",
@@ -78932,7 +78958,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199511042025212142",
@@ -79463,7 +79489,7 @@
     {
       "nip": "199512082025212146",
       "nama": "DESI WULANDARI",
-      "nama_berkas": "Desi Wundari, S.Pd",
+      "nama_berkas": "Desi Wulandari, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 KODI",
       "jenjang": "SMA",
@@ -79480,7 +79506,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199512082025212147",
@@ -82362,7 +82388,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199606042025211159",
@@ -82758,7 +82784,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199606262025211170",
@@ -83070,7 +83096,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199607152025212160",
@@ -83112,7 +83138,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199607152025212168",
@@ -83939,16 +83965,16 @@
     {
       "nip": "199610022025212134",
       "nama": "MARIA OKTAVIANI SELIA",
-      "nama_berkas": "",
+      "nama_berkas": "Maria Oktaviani Selia, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199610032025211111",
@@ -84023,16 +84049,16 @@
     {
       "nip": "199610052025212173",
       "nama": "FLORAVIA ONAS",
-      "nama_berkas": "",
+      "nama_berkas": "Floravia Onas,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199610072025211113",
@@ -84792,16 +84818,16 @@
     {
       "nip": "199612192025212120",
       "nama": "HELENORA HADIA JEHALU",
-      "nama_berkas": "",
+      "nama_berkas": "Helenora H. Jehalu, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199612232025212125",
@@ -86294,16 +86320,16 @@
     {
       "nip": "199704192025212111",
       "nama": "LEONARDA YULNELSA SULASTRI",
-      "nama_berkas": "",
+      "nama_berkas": "Leonarda Y. Sulastri, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199704202025212061",
@@ -87825,7 +87851,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199709282025211074",
@@ -88299,7 +88325,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199711152025212023",
@@ -91301,7 +91327,7 @@
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199811232025211033",
@@ -91421,7 +91447,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-01"
     },
     {
       "nip": "199812232025212104",
