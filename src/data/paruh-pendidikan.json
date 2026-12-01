@@ -2,31 +2,31 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Dinas Pendidikan dan Kebudayaan",
     "period": "2026",
-    "generated_at": "30 November 2026, 18:38 WITA",
-    "source_updated_at": "30 November 2026, 18:05 WITA",
+    "generated_at": "01 Desember 2026, 11:14 WITA",
+    "source_updated_at": "01 Desember 2026, 11:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total": 4379,
-    "processed": 4231,
-    "belum": 148,
-    "ratio": 96.62,
+    "processed": 4232,
+    "belum": 147,
+    "ratio": 96.64,
     "province": {
       "total": 4542,
-      "processed": 4382,
-      "ratio": 96.48
+      "processed": 4385,
+      "ratio": 96.54
     },
     "unit_count": 2,
-    "unregistered": 373,
+    "unregistered": 409,
     "satuan_kerja_count": 594
   },
   "jenjang": [
     {
       "name": "SMA",
       "total": 2901,
-      "processed": 2832,
-      "belum": 69,
-      "ratio": 97.62
+      "processed": 2833,
+      "belum": 68,
+      "ratio": 97.66
     },
     {
       "name": "SMK",
@@ -61,9 +61,9 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "total": 4378,
-      "processed": 4230,
-      "belum": 148,
-      "ratio": 96.62
+      "processed": 4231,
+      "belum": 147,
+      "ratio": 96.64
     },
     {
       "unit": "CABANG DINAS PENDIDIKAN WILAYAH VI, KELAS A, MELIPUTI WILAYAH KERJA KABUPATEN MANGGARAI TIMUR, KABUPATEN MANGGARAI DAN KABUPATEN MANGGARAI BARAT DI RUTENG",
@@ -4181,10 +4181,10 @@
     {
       "name": "SMAN PROBUR",
       "total": 3,
-      "processed": 2,
-      "belum": 1,
-      "ratio": 66.67,
-      "invalid": 1
+      "processed": 3,
+      "belum": 0,
+      "ratio": 100.0,
+      "invalid": 0
     },
     {
       "name": "SMAN1 LOURA",
@@ -4836,7 +4836,7 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "reason": "NIP tidak valid (1 baris)",
-      "count": 17
+      "count": 16
     },
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",

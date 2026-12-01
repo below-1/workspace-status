@@ -2,18 +2,18 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 18:39 WITA",
-    "source_updated_at": "30 November 2026, 18:05 WITA",
+    "generated_at": "01 Desember 2026, 11:14 WITA",
+    "source_updated_at": "01 Desember 2026, 11:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total_master": 4542,
-    "valid": 4373,
+    "valid": 4376,
     "needs_fix": 31,
-    "not_submitted": 138,
+    "not_submitted": 135,
     "needs_confirmation": 0,
-    "active_findings": 271,
-    "fixed_findings": 1707
+    "active_findings": 304,
+    "fixed_findings": 1714
   },
   "by_defect": [
     {
@@ -26,30 +26,30 @@
     {
       "code": "non_numeric_ni",
       "label": "NIP bukan angka",
-      "active": 66,
-      "fixed": 1246,
-      "total": 1312
+      "active": 67,
+      "fixed": 1247,
+      "total": 1314
     },
     {
       "code": "wrong_length_ni",
       "label": "Panjang NIP salah",
-      "active": 7,
+      "active": 12,
       "fixed": 29,
-      "total": 36
+      "total": 41
     },
     {
       "code": "trailing_000_ni",
       "label": "NIP berakhiran 000",
-      "active": 84,
-      "fixed": 215,
-      "total": 299
+      "active": 102,
+      "fixed": 217,
+      "total": 319
     },
     {
       "code": "unregistered_ni",
       "label": "NIP tidak terdaftar",
-      "active": 73,
-      "fixed": 90,
-      "total": 163
+      "active": 82,
+      "fixed": 91,
+      "total": 173
     },
     {
       "code": "numeric_cell_ni",
@@ -62,15 +62,15 @@
       "code": "duplicate_ni_diff_name",
       "label": "NIP ganda beda nama",
       "active": 0,
-      "fixed": 109,
-      "total": 109
+      "fixed": 112,
+      "total": 112
     }
   ],
   "by_jenjang": [
     {
       "name": "SMA",
-      "active": 91,
-      "fixed": 894,
+      "active": 90,
+      "fixed": 895,
       "total": 985
     },
     {
@@ -93,31 +93,31 @@
     },
     {
       "name": "Tidak diketahui",
-      "active": 60,
-      "fixed": 163,
-      "total": 223
+      "active": 94,
+      "fixed": 169,
+      "total": 263
     }
   ],
   "by_group": [
     {
       "key": "Pendidikan",
       "label": "Pendidikan",
-      "active": 228,
-      "fixed": 1565,
+      "active": 227,
+      "fixed": 1566,
       "total": 1793
     },
     {
       "key": "Non-Pendidikan",
       "label": "Non-Pendidikan",
-      "active": 29,
-      "fixed": 105,
-      "total": 134
+      "active": 65,
+      "fixed": 109,
+      "total": 174
     },
     {
       "key": "Tidak diketahui",
       "label": "Tidak diketahui",
-      "active": 14,
-      "fixed": 37,
+      "active": 12,
+      "fixed": 39,
       "total": 51
     }
   ]

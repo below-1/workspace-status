@@ -2,11 +2,63 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 18:39 WITA",
-    "source_updated_at": "30 November 2026, 18:05 WITA",
+    "generated_at": "01 Desember 2026, 11:14 WITA",
+    "source_updated_at": "01 Desember 2026, 11:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
+    {
+      "id": "f792e3e41bc7",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T09:08:05+08:00",
+      "sender_email": "rambuviviana401@gmail.com",
+      "outcome": "no_excel",
+      "reasons": [
+        "no_excel"
+      ],
+      "excel_count": 0,
+      "pdf_count": 1,
+      "rows_parsed": 0,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "d1307a5b3939",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T11:13:46+08:00",
+      "sender_email": "smanprobur2@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 3,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "24d965096919",
+      "received_on": "2026-12-01",
+      "received_at": "2026-12-01T01:00:54+08:00",
+      "sender_email": "basoflorianus@gmail.com",
+      "outcome": "no_excel",
+      "reasons": [
+        "no_excel"
+      ],
+      "excel_count": 0,
+      "pdf_count": 1,
+      "rows_parsed": 0,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
     {
       "id": "f8365f8a637f",
       "received_on": "2026-11-30",
@@ -24658,7 +24710,7 @@
       "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
-      "rows_parsed": 3,
+      "rows_parsed": 4,
       "active_findings": 0,
       "fixed_findings": 0,
       "findings": [],
@@ -30218,31 +30270,21 @@
       "received_on": "2026-11-19",
       "received_at": "2026-11-19T19:48:06+08:00",
       "sender_email": "smanprobur2@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "trailing_000_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 3,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "trailing_000_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "198408082025212000",
-          "defects": [
-            "trailing_000_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -30574,12 +30616,12 @@
       "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
-      "rows_parsed": 1,
+      "rows_parsed": 5,
       "active_findings": 0,
       "fixed_findings": 0,
       "findings": [],
       "invalid_nips": [],
-      "mixed_unit_count": 0
+      "mixed_unit_count": 1
     },
     {
       "id": "719e949e6056",

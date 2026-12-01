@@ -2,24 +2,24 @@
   "meta": {
     "title": "Status rekapitulasi data evaluasi PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "30 November 2026, 18:38 WITA",
-    "source_updated_at": "30 November 2026, 18:05 WITA",
+    "generated_at": "01 Desember 2026, 11:14 WITA",
+    "source_updated_at": "01 Desember 2026, 11:13 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total": 4542,
-    "processed": 4382,
-    "belum": 160,
-    "ratio": 96.48,
-    "unregistered": 373,
+    "processed": 4385,
+    "belum": 157,
+    "ratio": 96.54,
+    "unregistered": 409,
     "groups": [
       {
         "key": "pendidikan",
         "title": "PPPK Paruh Waktu — Dinas Pendidikan dan Kebudayaan",
         "total": 4379,
-        "processed": 4231,
-        "belum": 148,
-        "ratio": 96.62,
+        "processed": 4232,
+        "belum": 147,
+        "ratio": 96.64,
         "unit_count": 2,
         "satuan_kerja_count": 594
       },
@@ -27,9 +27,9 @@
         "key": "non-pendidikan",
         "title": "PPPK Paruh Waktu — Non Dinas Pendidikan",
         "total": 163,
-        "processed": 151,
-        "belum": 12,
-        "ratio": 92.64,
+        "processed": 153,
+        "belum": 10,
+        "ratio": 93.87,
         "unit_count": 23,
         "satuan_kerja_count": 0
       }
