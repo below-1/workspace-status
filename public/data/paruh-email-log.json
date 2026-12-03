@@ -2,11 +2,247 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 21:07 WITA",
-    "source_updated_at": "01 Desember 2026, 18:15 WITA",
+    "generated_at": "03 Desember 2026, 08:39 WITA",
+    "source_updated_at": "02 Desember 2026, 16:57 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
+    {
+      "id": "fddae8ea5783",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T09:22:40+08:00",
+      "sender_email": "sman1waikabubak0883@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 30,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 2
+    },
+    {
+      "id": "e7077a436e4c",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T13:12:13+08:00",
+      "sender_email": "tombang.simorangkir@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 9,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "da23902540b7",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T10:33:49+08:00",
+      "sender_email": "christianrutung42@admin.sma.belajar.id",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 14,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "d343d5841adc",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T16:56:02+08:00",
+      "sender_email": "darsybatuk17@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 0,
+      "fixed_findings": 1,
+      "findings": [
+        {
+          "code": "unregistered_ni",
+          "active": 0,
+          "fixed": 1
+        }
+      ],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "c1810bd8e4c4",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T16:57:05+08:00",
+      "sender_email": "darsybatuk17@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 0,
+      "fixed_findings": 1,
+      "findings": [
+        {
+          "code": "unregistered_ni",
+          "active": 0,
+          "fixed": 1
+        }
+      ],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "bae63d10414a",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T14:16:51+08:00",
+      "sender_email": "sma1kambera@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 7,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "977f7bb72add",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T11:13:28+08:00",
+      "sender_email": "herminigildus53@admin.smk.belajar.id",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 5,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 1
+    },
+    {
+      "id": "8220e836ce65",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T11:22:37+08:00",
+      "sender_email": "tombang.simorangkir@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 9,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "6669e57d1829",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T09:34:53+08:00",
+      "sender_email": "sman1waikabubak0883@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 30,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 2
+    },
+    {
+      "id": "3bbeb7ddea97",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T09:50:50+08:00",
+      "sender_email": "progserti20@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "314af749bc9b",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T10:50:26+08:00",
+      "sender_email": "smknegeri2lamboya01@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 11,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 11
+    },
+    {
+      "id": "30f69e5d08ee",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T08:51:59+08:00",
+      "sender_email": "smanbinino8@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "30bb9748be7f",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T11:52:37+08:00",
+      "sender_email": "tinihadad2@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 5,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "1fe411d44d59",
+      "received_on": "2026-12-02",
+      "received_at": "2026-12-02T09:58:31+08:00",
+      "sender_email": "junimusputmo60@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 3,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
     {
       "id": "f792e3e41bc7",
       "received_on": "2026-12-01",
@@ -68,31 +304,21 @@
       "received_on": "2026-12-01",
       "received_at": "2026-12-01T17:03:43+08:00",
       "sender_email": "darsybatuk17@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199512232025211117",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -134,31 +360,21 @@
       "received_on": "2026-12-01",
       "received_at": "2026-12-01T17:05:24+08:00",
       "sender_email": "darsybatuk17@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199512232025211117",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -234,31 +450,21 @@
       "received_on": "2026-12-01",
       "received_at": "2026-12-01T15:13:20+08:00",
       "sender_email": "sma1kambera@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "wrong_length_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 7,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "wrong_length_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "19910401202521158",
-          "defects": [
-            "wrong_length_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -266,31 +472,21 @@
       "received_on": "2026-12-01",
       "received_at": "2026-12-01T17:05:51+08:00",
       "sender_email": "darsybatuk17@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199512232025211117",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -2778,31 +2974,21 @@
       "received_on": "2026-11-26",
       "received_at": "2026-11-26T13:31:42+08:00",
       "sender_email": "darsybatuk17@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199512232025211117",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -4431,31 +4617,21 @@
       "received_on": "2026-11-25",
       "received_at": "2026-11-25T18:35:11+08:00",
       "sender_email": "mariatadas0192@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199512232025211117",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -4613,31 +4789,21 @@
       "received_on": "2026-11-25",
       "received_at": "2026-11-25T20:12:09+08:00",
       "sender_email": "mariatadas0192@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199512232025211117",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -14463,102 +14629,18 @@
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 15,
-      "active_findings": 15,
-      "fixed_findings": 0,
+      "active_findings": 1,
+      "fixed_findings": 14,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 15,
-          "fixed": 0
+          "active": 1,
+          "fixed": 14
         }
       ],
       "invalid_nips": [
         {
-          "nip": ", 19910413202511126",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",196911302025211030",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",197202142025211061",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",197302062025211060",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",198503012025212000",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",198805212025211129",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199001162025212143",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199003112025212130",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199201302025211115",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",19950101202511298",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199609132025212152",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199801042025212124",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
           "nip": ",199804042025211097",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199808132025212119",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": ",199809192025212122",
           "defects": [
             "non_numeric_ni"
           ]
@@ -15058,31 +15140,21 @@
       "received_on": "2026-11-23",
       "received_at": "2026-11-23T23:45:16+08:00",
       "sender_email": "cpk.wilayah7sumba@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 7,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "198905292025211216",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -18153,79 +18225,21 @@
       "received_on": "2026-11-23",
       "received_at": "2026-11-23T15:03:16+08:00",
       "sender_email": "cpk.wilayah7sumba@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "non_numeric_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 9,
-      "active_findings": 9,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 9,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 9,
-          "fixed": 0
+          "active": 0,
+          "fixed": 9
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "NIPPPK 198802172025212119",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.198711122025211142",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.198802012025211169",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199005012025211141",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199404172025211141",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199412022025212154",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199504022025212184",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199504272025212195",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199706232025212135",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -19421,31 +19435,21 @@
       "received_on": "2026-11-23",
       "received_at": "2026-11-23T15:06:41+08:00",
       "sender_email": "cpk.wilayah7sumba@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 11,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199502262025211109",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 10
     },
     {
@@ -22383,79 +22387,21 @@
       "received_on": "2026-11-21",
       "received_at": "2026-11-21T21:20:22+08:00",
       "sender_email": "cpk.wilayah7sumba@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "non_numeric_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 9,
-      "active_findings": 9,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 9,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 9,
-          "fixed": 0
+          "active": 0,
+          "fixed": 9
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "NIPPPK 198802172025212119",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.198711122025211142",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.198802012025211169",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199005012025211141",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199404172025211141",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199412022025212154",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199504022025212184",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199504272025212195",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199706232025212135",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -23351,31 +23297,21 @@
       "received_on": "2026-11-21",
       "received_at": "2026-11-21T23:15:47+08:00",
       "sender_email": "cpk.wilayah7sumba@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 11,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199502262025211109",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 10
     },
     {
@@ -29293,13 +29229,13 @@
       "excel_count": 60,
       "pdf_count": 1,
       "rows_parsed": 552,
-      "active_findings": 16,
-      "fixed_findings": 90,
+      "active_findings": 6,
+      "fixed_findings": 100,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 10,
-          "fixed": 66
+          "active": 1,
+          "fixed": 75
         },
         {
           "code": "wrong_length_ni",
@@ -29313,8 +29249,8 @@
         },
         {
           "code": "unregistered_ni",
-          "active": 4,
-          "fixed": 3
+          "active": 3,
+          "fixed": 4
         },
         {
           "code": "numeric_cell_ni",
@@ -29347,70 +29283,10 @@
           ]
         },
         {
-          "nip": "199502262025211109",
-          "defects": [
-            "unregistered_ni"
-          ]
-        },
-        {
           "nip": "3",
           "defects": [
             "wrong_length_ni",
             "numeric_cell_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK 198802172025212119",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.198711122025211142",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.198802012025211169",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199005012025211141",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199404172025211141",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199412022025212154",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199504022025212184",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199504272025212195",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        },
-        {
-          "nip": "NIPPPK.199706232025212135",
-          "defects": [
-            "non_numeric_ni"
           ]
         },
         {
@@ -29829,31 +29705,21 @@
       "received_on": "2026-11-20",
       "received_at": "2026-11-20T10:14:41+08:00",
       "sender_email": "smanbinino8@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "199919212925211078",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {

@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 21:07 WITA",
-    "source_updated_at": "01 Desember 2026, 18:15 WITA",
+    "generated_at": "03 Desember 2026, 08:39 WITA",
+    "source_updated_at": "02 Desember 2026, 16:57 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -430,19 +430,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",196911302025211030",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -1144,19 +1144,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",197202142025211061",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -1638,19 +1638,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",197302062025211060",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -7239,7 +7239,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "197910142021212004",
@@ -7619,7 +7619,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198001022025211026",
@@ -8657,7 +8657,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198007042025211015",
@@ -16445,7 +16445,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198403022025211149",
@@ -17323,7 +17323,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198405312021211000",
@@ -19124,17 +19124,19 @@
       "jenjang": "Tidak diketahui",
       "status": "needs_fix",
       "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",198503012025212000",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -19144,12 +19146,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198503032025212039",
@@ -21713,7 +21715,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198512122025211184",
@@ -22276,12 +22278,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 LAMBA LEDA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198602192025212079",
@@ -23643,7 +23645,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198607152025212160",
@@ -23816,16 +23818,16 @@
     {
       "nip": "198608032025211170",
       "nama": "ABRAHAM DOMINIKUS BLEGUR",
-      "nama_berkas": "",
+      "nama_berkas": "Abraham Dominikus Blegur., S.Pd.Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI RESTORASI PADANGSUL",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198608032025212115",
@@ -25818,12 +25820,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 LAMBA LEDA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198701242022211004",
@@ -26079,7 +26081,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198702182025211115",
@@ -28564,7 +28566,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198707182025211149",
@@ -30106,7 +30108,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198710232025212135",
@@ -30609,23 +30611,23 @@
     {
       "nip": "198711122025211142",
       "nama": "OKTAVIANUS DELO KAKA",
-      "nama_berkas": "Oktavianus Delo Kaka, S.Pd.",
+      "nama_berkas": "Oktavianus Delo Kaka, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.198711122025211142",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -31355,12 +31357,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 LAMBA LEDA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198712312025212071",
@@ -31789,16 +31791,16 @@
     {
       "nip": "198801262025212108",
       "nama": "MARIANA YOSEFINA AUNUNG ILLU",
-      "nama_berkas": "",
+      "nama_berkas": "Mariana Yosefina Aunung Illu., S.Si.Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI RESTORASI PADANGSUL",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198801272025212106",
@@ -31845,23 +31847,23 @@
     {
       "nip": "198802012025211169",
       "nama": "YOHANIS RAHA NDAKU WEHANG",
-      "nama_berkas": "Yohanis Raha Ndaku Wehang,S.Pd.",
+      "nama_berkas": "Yohanis Raha Ndaku Wehang, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.198802012025211169",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -32007,23 +32009,23 @@
     {
       "nip": "198802172025212119",
       "nama": "LENI TARAMBURUNG",
-      "nama_berkas": "LENI TARAMBURUNG, S.IP",
+      "nama_berkas": "Leni Taramburung, S.IP",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK 198802172025212119",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -32038,7 +32040,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198802172025212126",
@@ -33519,19 +33521,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",198805212025211129",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -33772,7 +33774,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198806052025211249",
@@ -35850,7 +35852,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198809212025211111",
@@ -37827,12 +37829,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 LAMBA LEDA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198901272025212059",
@@ -40073,16 +40075,16 @@
     {
       "nip": "198905202025211216",
       "nama": "MARKUS KARANGGA MANANG",
-      "nama_berkas": "",
+      "nama_berkas": "MARKUS KARANGGA MANANG, S.Pd.K",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI MATAWAI LA PAWU",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198905202025212225",
@@ -40355,15 +40357,17 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "198905292025211216",
           "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -41744,7 +41748,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198908102025211229",
@@ -43734,7 +43738,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "198912052025211147",
@@ -44437,23 +44441,23 @@
     {
       "nip": "199001162025212143",
       "nama": "YENI WILLU WOGA",
-      "nama_berkas": "Yeni Willu Woga, S.Pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "jenjang": "Unit induk Dinas Pendidikan",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199001162025212143",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -45218,7 +45222,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199003042025212147",
@@ -45357,23 +45361,23 @@
     {
       "nip": "199003112025212130",
       "nama": "DELSIATI MALO",
-      "nama_berkas": "Delsiati Malo, s.pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199003112025212130",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -46333,23 +46337,23 @@
     {
       "nip": "199005012025211141",
       "nama": "KRISTIAN KALA OPUNG",
-      "nama_berkas": "Kristian Kala Opung,S.Pd",
+      "nama_berkas": "Kristian Kala Opung, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.199005012025211141",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -47984,7 +47988,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199008122025212000",
@@ -50362,7 +50366,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199012312025212334",
@@ -51730,7 +51734,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199103092025212158",
@@ -51758,7 +51762,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199103122025212156",
@@ -52129,16 +52133,16 @@
     {
       "nip": "199104012025211158",
       "nama": "APRIANTO DOMU KILIMANDU",
-      "nama_berkas": "",
+      "nama_berkas": "Aprianto Domu Kilimandu, A.Md.kep",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 KAMBERA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "19910401202521158",
@@ -52149,17 +52153,19 @@
       "jenjang": "Tidak diketahui",
       "status": "needs_fix",
       "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
         "wrong_length_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "wrong_length_ni",
           "raw": "19910401202521158",
           "detail": "length=17"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-12-01"
     },
     {
@@ -52355,17 +52361,19 @@
       "jenjang": "Tidak diketahui",
       "status": "needs_fix",
       "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ", 19910413202511126",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -52389,12 +52397,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "jenjang": "Unit induk Dinas Pendidikan",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199104142025211051",
@@ -52608,7 +52616,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199104232025212155",
@@ -54074,7 +54082,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199107162025212168",
@@ -54990,7 +54998,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199109172025212031",
@@ -57105,19 +57113,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199201302025211115",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -59557,7 +59565,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199206062025212255",
@@ -60396,16 +60404,16 @@
     {
       "nip": "199207272025211223",
       "nama": "SEMRI NERO LENG",
-      "nama_berkas": "",
+      "nama_berkas": "Semri Nero Leng., S.Pd.Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI RESTORASI PADANGSUL",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199207272025211225",
@@ -60502,16 +60510,16 @@
     {
       "nip": "199207312025212141",
       "nama": "MARIA SISILIA ETI",
-      "nama_berkas": "",
+      "nama_berkas": "MARIA SISILIA ETI, S.S.I.",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "jenjang": "Unit induk Dinas Pendidikan",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199208012025212167",
@@ -62225,7 +62233,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199211252025211145",
@@ -62351,7 +62359,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199212042025212171",
@@ -64701,7 +64709,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199304142025212210",
@@ -66878,12 +66886,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 2 LAMBA LEDA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199309022025212168",
@@ -67151,7 +67159,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199309182025212157",
@@ -68178,7 +68186,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199311242025212132",
@@ -68396,7 +68404,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199312152025212165",
@@ -69140,7 +69148,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199402092025211120",
@@ -69959,19 +69967,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.199404172025211141",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -70504,7 +70512,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199405122025212172",
@@ -72770,7 +72778,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199409292025212157",
@@ -73624,7 +73632,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199411252025211108",
@@ -73727,23 +73735,23 @@
     {
       "nip": "199412022025212154",
       "nama": "DESIANI BANGU AMAH",
-      "nama_berkas": "Desiani Bangu Amah , S.Pd.",
+      "nama_berkas": "Desiani Bangu Amah, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.199412022025212154",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -74117,17 +74125,19 @@
       "jenjang": "Tidak diketahui",
       "status": "needs_fix",
       "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",19950101202511298",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -74137,12 +74147,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199501012025211300",
@@ -74772,7 +74782,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199502122025211139",
@@ -75029,15 +75039,17 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "199502262025211109",
           "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -75264,7 +75276,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199503082025212145",
@@ -75723,19 +75735,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.199504022025212184",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -76257,23 +76269,23 @@
     {
       "nip": "199504272025212195",
       "nama": "NYAI ARMELIA SAID",
-      "nama_berkas": "Nyai Armelia Said , S.Pd.",
+      "nama_berkas": "Nyai Armelia Said, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.199504272025212195",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -78860,7 +78872,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199510212025211097",
@@ -78915,16 +78927,16 @@
     {
       "nip": "199510262025211109",
       "nama": "ANDRE MARTINUS KADOBO",
-      "nama_berkas": "",
+      "nama_berkas": "Andre M. Kadobo,S.Pd;Gr",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 2 LAMBOYA",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199510262025212024",
@@ -79419,16 +79431,16 @@
     {
       "nip": "199512032025211117",
       "nama": "INDRA MARKUS LAITERA",
-      "nama_berkas": "",
+      "nama_berkas": "Indra Markus Laitera, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 SEMAU",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199512032025212159",
@@ -79723,16 +79735,18 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "199512232025211117",
           "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
-      "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199512252025211140",
@@ -81798,7 +81812,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199604272025212155",
@@ -83678,7 +83692,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-20"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199609022025212129",
@@ -83873,23 +83887,23 @@
     {
       "nip": "199609132025212152",
       "nama": "PINSANTI AYU LEDE",
-      "nama_berkas": "Pinsanti Ayu Lede,S.Pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199609132025212152",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -83996,7 +84010,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199610032025211111",
@@ -84080,7 +84094,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199610072025211113",
@@ -84663,16 +84677,16 @@
     {
       "nip": "199611172025212118",
       "nama": "ELISABET NGAMAL",
-      "nama_berkas": "",
+      "nama_berkas": "Elisabet Ngamal, S. Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 BOLENG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199611212025212137",
@@ -84849,7 +84863,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199612232025212125",
@@ -86351,7 +86365,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199704202025212061",
@@ -87058,23 +87072,23 @@
     {
       "nip": "199706232025212135",
       "nama": "TRIFONIA OSWIN LETE",
-      "nama_berkas": "Trifonia Oswin Lete , S.Pd",
+      "nama_berkas": "Trifonia Oswin Lete, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI 2 HAHARU",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "NIPPPK.199706232025212135",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -88621,7 +88635,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199712092025212017",
@@ -88649,7 +88663,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199712122025212191",
@@ -88944,23 +88958,23 @@
     {
       "nip": "199801042025212124",
       "nama": "JENIVERA CAROLINA RIANG GESI",
-      "nama_berkas": "Jenivera Carolina Riang Gesi, S.Pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199801042025212124",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -89697,7 +89711,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199803232025212146",
@@ -89808,7 +89822,7 @@
     {
       "nip": "199804042025211097",
       "nama": "YOHANIS PUTRA TAMA KAMURI",
-      "nama_berkas": "Yohanis P. T. Kamuri, S. Pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
@@ -90511,7 +90525,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-12-01"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199806292025212123",
@@ -91006,23 +91020,23 @@
     {
       "nip": "199808132025212119",
       "nama": "ROSITA HENDRIANA MARIA TAKA",
-      "nama_berkas": "Rosita Hendriana Maria Taka, S. Pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199808132025212119",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -91140,23 +91154,23 @@
     {
       "nip": "199809192025212122",
       "nama": "SEPTIANA NOVARITA METE",
-      "nama_berkas": "Septiana Novarita Mete, S. Pd",
+      "nama_berkas": "",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 WAIKABUBAK",
       "jenjang": "SMA",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": ",199809192025212122",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -92782,7 +92796,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199908232025212084",
@@ -92946,12 +92960,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI BININO",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-02"
     },
     {
       "nip": "199910242025212096",
@@ -93122,15 +93136,17 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "199919212925211078",
           "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-20"
     },
     {

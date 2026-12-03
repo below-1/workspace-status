@@ -2,18 +2,18 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "01 Desember 2026, 21:07 WITA",
-    "source_updated_at": "01 Desember 2026, 18:15 WITA",
+    "generated_at": "03 Desember 2026, 08:39 WITA",
+    "source_updated_at": "02 Desember 2026, 16:57 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total_master": 4542,
-    "valid": 4399,
-    "needs_fix": 31,
-    "not_submitted": 112,
+    "valid": 4437,
+    "needs_fix": 11,
+    "not_submitted": 94,
     "needs_confirmation": 0,
-    "active_findings": 308,
-    "fixed_findings": 1815
+    "active_findings": 249,
+    "fixed_findings": 1876
   },
   "by_defect": [
     {
@@ -26,15 +26,15 @@
     {
       "code": "non_numeric_ni",
       "label": "NIP bukan angka",
-      "active": 67,
-      "fixed": 1343,
+      "active": 26,
+      "fixed": 1384,
       "total": 1410
     },
     {
       "code": "wrong_length_ni",
       "label": "Panjang NIP salah",
-      "active": 13,
-      "fixed": 29,
+      "active": 12,
+      "fixed": 30,
       "total": 42
     },
     {
@@ -47,9 +47,9 @@
     {
       "code": "unregistered_ni",
       "label": "NIP tidak terdaftar",
-      "active": 86,
-      "fixed": 93,
-      "total": 179
+      "active": 69,
+      "fixed": 112,
+      "total": 181
     },
     {
       "code": "numeric_cell_ni",
@@ -69,9 +69,9 @@
   "by_jenjang": [
     {
       "name": "SMA",
-      "active": 95,
-      "fixed": 990,
-      "total": 1085
+      "active": 40,
+      "fixed": 1047,
+      "total": 1087
     },
     {
       "name": "SMK",
@@ -81,8 +81,8 @@
     },
     {
       "name": "Unit induk Dinas Pendidikan",
-      "active": 1,
-      "fixed": 46,
+      "active": 0,
+      "fixed": 47,
       "total": 47
     },
     {
@@ -93,8 +93,8 @@
     },
     {
       "name": "Tidak diketahui",
-      "active": 94,
-      "fixed": 169,
+      "active": 91,
+      "fixed": 172,
       "total": 263
     }
   ],
@@ -102,9 +102,9 @@
     {
       "key": "Pendidikan",
       "label": "Pendidikan",
-      "active": 231,
-      "fixed": 1667,
-      "total": 1898
+      "active": 172,
+      "fixed": 1728,
+      "total": 1900
     },
     {
       "key": "Non-Pendidikan",
