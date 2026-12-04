@@ -2,19 +2,19 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Dinas Pendidikan dan Kebudayaan",
     "period": "2026",
-    "generated_at": "03 Desember 2026, 08:39 WITA",
-    "source_updated_at": "02 Desember 2026, 16:57 WITA",
+    "generated_at": "04 Desember 2026, 17:09 WITA",
+    "source_updated_at": "04 Desember 2026, 08:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total": 4379,
-    "processed": 4294,
-    "belum": 85,
-    "ratio": 98.06,
+    "processed": 4298,
+    "belum": 81,
+    "ratio": 98.15,
     "province": {
       "total": 4542,
-      "processed": 4447,
-      "ratio": 97.91
+      "processed": 4451,
+      "ratio": 98.0
     },
     "unit_count": 2,
     "unregistered": 410,
@@ -24,16 +24,16 @@
     {
       "name": "SMA",
       "total": 2901,
-      "processed": 2874,
-      "belum": 27,
-      "ratio": 99.07
+      "processed": 2876,
+      "belum": 25,
+      "ratio": 99.14
     },
     {
       "name": "SMK",
       "total": 1085,
-      "processed": 1059,
-      "belum": 26,
-      "ratio": 97.6
+      "processed": 1061,
+      "belum": 24,
+      "ratio": 97.79
     },
     {
       "name": "Unit induk Dinas Pendidikan",
@@ -61,9 +61,9 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "total": 4378,
-      "processed": 4293,
-      "belum": 85,
-      "ratio": 98.06
+      "processed": 4297,
+      "belum": 81,
+      "ratio": 98.15
     },
     {
       "unit": "CABANG DINAS PENDIDIKAN WILAYAH VI, KELAS A, MELIPUTI WILAYAH KERJA KABUPATEN MANGGARAI TIMUR, KABUPATEN MANGGARAI DAN KABUPATEN MANGGARAI BARAT DI RUTENG",
@@ -1133,10 +1133,10 @@
     {
       "name": "SMK NEGERI 1 PANDAWAI",
       "total": 10,
-      "processed": 9,
-      "belum": 1,
-      "ratio": 90.0,
-      "invalid": 1
+      "processed": 10,
+      "belum": 0,
+      "ratio": 100.0,
+      "invalid": 0
     },
     {
       "name": "SMK NEGERI 2 WELAK",
@@ -1677,9 +1677,9 @@
     {
       "name": "SMAN 1 LAMBOYA",
       "total": 8,
-      "processed": 7,
-      "belum": 1,
-      "ratio": 87.5,
+      "processed": 8,
+      "belum": 0,
+      "ratio": 100.0,
       "invalid": 0
     },
     {
@@ -2517,9 +2517,9 @@
     {
       "name": "SMA NEGERI KOLANA",
       "total": 6,
-      "processed": 5,
-      "belum": 1,
-      "ratio": 83.33,
+      "processed": 6,
+      "belum": 0,
+      "ratio": 100.0,
       "invalid": 0
     },
     {
@@ -4261,9 +4261,9 @@
     {
       "name": "SMKN 1 KABUPATEN KUPANG",
       "total": 3,
-      "processed": 2,
-      "belum": 1,
-      "ratio": 66.67,
+      "processed": 3,
+      "belum": 0,
+      "ratio": 100.0,
       "invalid": 0
     },
     {
@@ -4836,7 +4836,7 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "reason": "NIP tidak valid (1 baris)",
-      "count": 13
+      "count": 10
     },
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",

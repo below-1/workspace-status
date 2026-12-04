@@ -2,11 +2,107 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "03 Desember 2026, 08:39 WITA",
-    "source_updated_at": "02 Desember 2026, 16:57 WITA",
+    "generated_at": "04 Desember 2026, 17:09 WITA",
+    "source_updated_at": "04 Desember 2026, 08:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
+    {
+      "id": "e36262e9ce7f",
+      "received_on": "2026-12-04",
+      "received_at": "2026-12-04T08:14:47+08:00",
+      "sender_email": "jenitabulu93@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 9,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 1
+    },
+    {
+      "id": "96f2ab060329",
+      "received_on": "2026-12-03",
+      "received_at": "2026-12-03T13:01:14+08:00",
+      "sender_email": "smkn1pandawai@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 10,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "8e1d6b5ab2d1",
+      "received_on": "2026-12-03",
+      "received_at": "2026-12-03T16:07:52+08:00",
+      "sender_email": "smknegeri1kabkpg@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 3,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 3
+    },
+    {
+      "id": "80c20771d935",
+      "received_on": "2026-12-03",
+      "received_at": "2026-12-03T10:28:52+08:00",
+      "sender_email": "matingmauronal91@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 7,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 1
+    },
+    {
+      "id": "5f381e9dc6f7",
+      "received_on": "2026-12-03",
+      "received_at": "2026-12-03T09:04:22+08:00",
+      "sender_email": "rofinus.wake41@admin.sma.belajar.id",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 4,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 0
+    },
+    {
+      "id": "0d5a133efee8",
+      "received_on": "2026-12-03",
+      "received_at": "2026-12-03T10:14:18+08:00",
+      "sender_email": "matingmauronal91@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 7,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 1
+    },
     {
       "id": "fddae8ea5783",
       "received_on": "2026-12-02",
@@ -6551,31 +6647,21 @@
       "received_on": "2026-11-25",
       "received_at": "2026-11-25T22:41:51+08:00",
       "sender_email": "jenitabulu93@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "unregistered_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 9,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "unregistered_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "198202202025211110",
-          "defects": [
-            "unregistered_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 1
     },
     {
@@ -7624,31 +7710,21 @@
       "received_on": "2026-11-24",
       "received_at": "2026-11-24T16:45:10+08:00",
       "sender_email": "smkn1taebenu@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "trailing_000_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 4,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "trailing_000_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "198704182025211000",
-          "defects": [
-            "trailing_000_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -16966,31 +17042,21 @@
       "received_on": "2026-11-23",
       "received_at": "2026-11-23T10:53:19+08:00",
       "sender_email": "smkn1pandawai@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "non_numeric_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 10,
-      "active_findings": 1,
-      "fixed_findings": 0,
+      "active_findings": 0,
+      "fixed_findings": 1,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "`198608182025212170",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -25264,21 +25330,18 @@
       "received_on": "2026-11-21",
       "received_at": "2026-11-21T22:20:52+08:00",
       "sender_email": "cpk.wilayah7sumba@gmail.com",
-      "outcome": "nip",
-      "reasons": [
-        "nip",
-        "non_numeric_ni"
-      ],
+      "outcome": "valid",
+      "reasons": [],
       "excel_count": 1,
       "pdf_count": 1,
       "rows_parsed": 19,
-      "active_findings": 1,
-      "fixed_findings": 8,
+      "active_findings": 0,
+      "fixed_findings": 9,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 1,
-          "fixed": 0
+          "active": 0,
+          "fixed": 1
         },
         {
           "code": "trailing_000_ni",
@@ -25286,14 +25349,7 @@
           "fixed": 8
         }
       ],
-      "invalid_nips": [
-        {
-          "nip": "`198608182025212170",
-          "defects": [
-            "non_numeric_ni"
-          ]
-        }
-      ],
+      "invalid_nips": [],
       "mixed_unit_count": 0
     },
     {
@@ -29221,7 +29277,6 @@
       "outcome": "nip",
       "reasons": [
         "nip",
-        "non_numeric_ni",
         "numeric_cell_ni",
         "unregistered_ni",
         "wrong_length_ni"
@@ -29229,13 +29284,13 @@
       "excel_count": 60,
       "pdf_count": 1,
       "rows_parsed": 552,
-      "active_findings": 6,
-      "fixed_findings": 100,
+      "active_findings": 5,
+      "fixed_findings": 101,
       "findings": [
         {
           "code": "non_numeric_ni",
-          "active": 1,
-          "fixed": 75
+          "active": 0,
+          "fixed": 76
         },
         {
           "code": "wrong_length_ni",
@@ -29287,12 +29342,6 @@
           "defects": [
             "wrong_length_ni",
             "numeric_cell_ni"
-          ]
-        },
-        {
-          "nip": "`198608182025212170",
-          "defects": [
-            "non_numeric_ni"
           ]
         }
       ],

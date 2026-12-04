@@ -2,18 +2,18 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "03 Desember 2026, 08:39 WITA",
-    "source_updated_at": "02 Desember 2026, 16:57 WITA",
+    "generated_at": "04 Desember 2026, 17:09 WITA",
+    "source_updated_at": "04 Desember 2026, 08:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total_master": 4542,
-    "valid": 4437,
-    "needs_fix": 11,
-    "not_submitted": 94,
+    "valid": 4441,
+    "needs_fix": 10,
+    "not_submitted": 91,
     "needs_confirmation": 0,
-    "active_findings": 249,
-    "fixed_findings": 1876
+    "active_findings": 242,
+    "fixed_findings": 1883
   },
   "by_defect": [
     {
@@ -26,8 +26,8 @@
     {
       "code": "non_numeric_ni",
       "label": "NIP bukan angka",
-      "active": 26,
-      "fixed": 1384,
+      "active": 21,
+      "fixed": 1389,
       "total": 1410
     },
     {
@@ -40,15 +40,15 @@
     {
       "code": "trailing_000_ni",
       "label": "NIP berakhiran 000",
-      "active": 101,
-      "fixed": 218,
+      "active": 100,
+      "fixed": 219,
       "total": 319
     },
     {
       "code": "unregistered_ni",
       "label": "NIP tidak terdaftar",
-      "active": 69,
-      "fixed": 112,
+      "active": 68,
+      "fixed": 113,
       "total": 181
     },
     {
@@ -69,14 +69,14 @@
   "by_jenjang": [
     {
       "name": "SMA",
-      "active": 40,
-      "fixed": 1047,
+      "active": 39,
+      "fixed": 1048,
       "total": 1087
     },
     {
       "name": "SMK",
-      "active": 118,
-      "fixed": 601,
+      "active": 112,
+      "fixed": 607,
       "total": 719
     },
     {
@@ -102,8 +102,8 @@
     {
       "key": "Pendidikan",
       "label": "Pendidikan",
-      "active": 172,
-      "fixed": 1728,
+      "active": 165,
+      "fixed": 1735,
       "total": 1900
     },
     {

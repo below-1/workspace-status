@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "03 Desember 2026, 08:39 WITA",
-    "source_updated_at": "02 Desember 2026, 16:57 WITA",
+    "generated_at": "04 Desember 2026, 17:09 WITA",
+    "source_updated_at": "04 Desember 2026, 08:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -139,7 +139,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "196903112025212015",
@@ -647,7 +647,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "197009172025211045",
@@ -8439,7 +8439,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "198005082025211028",
@@ -11690,16 +11690,16 @@
     {
       "nip": "198202202025211101",
       "nama": "SAUL HANDRIT SAFARI DJAWA",
-      "nama_berkas": "",
+      "nama_berkas": "SAUL HANDRIT SAVARI DJAWA",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMAN 1 LAMBOYA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-04"
     },
     {
       "nip": "198202202025211110",
@@ -11712,15 +11712,17 @@
       "errors": [
         "unregistered_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "fixed_errors": [
+        "unregistered_ni"
+      ],
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "unregistered_ni",
           "raw": "198202202025211110",
           "detail": "NIP tidak ditemukan pada data master PPPK"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-25"
     },
     {
@@ -16487,7 +16489,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198403092025212088",
@@ -17029,7 +17031,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198405122025212119",
@@ -20071,7 +20073,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198505272025212080",
@@ -24078,19 +24080,19 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMK NEGERI 1 PANDAWAI",
       "jenjang": "SMK",
-      "status": "needs_fix",
-      "errors": [
+      "status": "valid",
+      "errors": [],
+      "fixed_errors": [
         "non_numeric_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "non_numeric_ni",
           "raw": "`198608182025212170",
           "detail": "NIP hanya boleh memuat angka"
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-23"
     },
     {
@@ -24211,7 +24213,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "198608272025212102",
@@ -26539,7 +26541,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "198703122025212148",
@@ -27306,32 +27308,34 @@
       "jenjang": "Tidak diketahui",
       "status": "needs_fix",
       "errors": [
+        "unregistered_ni"
+      ],
+      "fixed_errors": [
         "trailing_000_ni"
       ],
-      "fixed_errors": [],
-      "active_details": [
+      "active_details": [],
+      "fixed_details": [
         {
           "code": "trailing_000_ni",
           "raw": "198704182025211000",
           "detail": ""
         }
       ],
-      "fixed_details": [],
       "received_on": "2026-11-24"
     },
     {
       "nip": "198704182025211125",
       "nama": "ALFONSUS NITTI",
-      "nama_berkas": "",
+      "nama_berkas": "Alfonsus Nitti, A.Md",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 KABUPATEN KUPANG",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198704182025212026",
@@ -27805,7 +27809,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198705252025212194",
@@ -28571,16 +28575,16 @@
     {
       "nip": "198707182025211149",
       "nama": "ROLAND ABRAM ARYOSIE AKAL",
-      "nama_berkas": "",
+      "nama_berkas": "ROLAND ABRAM ARYOSIE AKAL, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI KOLANA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198707202025211160",
@@ -29980,7 +29984,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198710132025212115",
@@ -40754,7 +40758,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198906202025212172",
@@ -41054,7 +41058,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "198907062025212189",
@@ -46588,7 +46592,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "199005142025211146",
@@ -50724,7 +50728,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "199101112025211153",
@@ -51414,7 +51418,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199102212025212105",
@@ -52546,7 +52550,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199104172025212187",
@@ -55368,7 +55372,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199110092025212173",
@@ -59649,7 +59653,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "199206112022212013",
@@ -62317,7 +62321,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-27"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199212012025212159",
@@ -64541,7 +64545,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199304052025212196",
@@ -64611,7 +64615,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "199304102025212205",
@@ -66105,7 +66109,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199307122025212199",
@@ -72404,7 +72408,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199409092025211167",
@@ -76082,7 +76086,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199504212025211141",
@@ -77725,7 +77729,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199507212025211135",
@@ -79936,7 +79940,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-25"
+      "received_on": "2026-12-04"
     },
     {
       "nip": "199601082025211022",
@@ -81396,7 +81400,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199604052024212051",
@@ -89017,7 +89021,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199801092025211110",
@@ -90017,7 +90021,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-23"
+      "received_on": "2026-12-03"
     },
     {
       "nip": "199805022025211119",
