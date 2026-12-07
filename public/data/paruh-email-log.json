@@ -2,11 +2,27 @@
   "meta": {
     "title": "Status email masuk PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "04 Desember 2026, 17:09 WITA",
-    "source_updated_at": "04 Desember 2026, 08:14 WITA",
+    "generated_at": "07 Desember 2026, 15:31 WITA",
+    "source_updated_at": "06 Desember 2026, 11:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
+    {
+      "id": "f0be15e3b302",
+      "received_on": "2026-12-06",
+      "received_at": "2026-12-06T11:14:39+08:00",
+      "sender_email": "yohanessaverius@gmail.com",
+      "outcome": "valid",
+      "reasons": [],
+      "excel_count": 1,
+      "pdf_count": 1,
+      "rows_parsed": 3,
+      "active_findings": 0,
+      "fixed_findings": 0,
+      "findings": [],
+      "invalid_nips": [],
+      "mixed_unit_count": 3
+    },
     {
       "id": "e36262e9ce7f",
       "received_on": "2026-12-04",

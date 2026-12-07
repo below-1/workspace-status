@@ -2,19 +2,19 @@
   "meta": {
     "title": "PPPK Paruh Waktu — Dinas Pendidikan dan Kebudayaan",
     "period": "2026",
-    "generated_at": "04 Desember 2026, 17:09 WITA",
-    "source_updated_at": "04 Desember 2026, 08:14 WITA",
+    "generated_at": "07 Desember 2026, 15:31 WITA",
+    "source_updated_at": "06 Desember 2026, 11:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total": 4379,
-    "processed": 4298,
-    "belum": 81,
-    "ratio": 98.15,
+    "processed": 4301,
+    "belum": 78,
+    "ratio": 98.22,
     "province": {
       "total": 4542,
-      "processed": 4451,
-      "ratio": 98.0
+      "processed": 4454,
+      "ratio": 98.06
     },
     "unit_count": 2,
     "unregistered": 410,
@@ -38,9 +38,9 @@
     {
       "name": "Unit induk Dinas Pendidikan",
       "total": 233,
-      "processed": 204,
-      "belum": 29,
-      "ratio": 87.55
+      "processed": 207,
+      "belum": 26,
+      "ratio": 88.84
     },
     {
       "name": "SLB",
@@ -61,9 +61,9 @@
     {
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "total": 4378,
-      "processed": 4297,
-      "belum": 81,
-      "ratio": 98.15
+      "processed": 4300,
+      "belum": 78,
+      "ratio": 98.22
     },
     {
       "unit": "CABANG DINAS PENDIDIKAN WILAYAH VI, KELAS A, MELIPUTI WILAYAH KERJA KABUPATEN MANGGARAI TIMUR, KABUPATEN MANGGARAI DAN KABUPATEN MANGGARAI BARAT DI RUTENG",
@@ -77,9 +77,9 @@
     {
       "name": "DINAS PENDIDIKAN DAN KEBUDAYAAN PROVINSI NTT",
       "total": 233,
-      "processed": 204,
-      "belum": 29,
-      "ratio": 87.55,
+      "processed": 207,
+      "belum": 26,
+      "ratio": 88.84,
       "invalid": 0
     },
     {

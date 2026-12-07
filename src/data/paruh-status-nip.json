@@ -2,15 +2,15 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "04 Desember 2026, 17:09 WITA",
-    "source_updated_at": "04 Desember 2026, 08:14 WITA",
+    "generated_at": "07 Desember 2026, 15:31 WITA",
+    "source_updated_at": "06 Desember 2026, 11:14 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "summary": {
     "total_master": 4542,
-    "valid": 4441,
+    "valid": 4444,
     "needs_fix": 10,
-    "not_submitted": 91,
+    "not_submitted": 88,
     "needs_confirmation": 0,
     "active_findings": 242,
     "fixed_findings": 1883
