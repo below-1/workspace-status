@@ -2,8 +2,8 @@
   "meta": {
     "title": "Status dan Temuan NIP PPPK Paruh Waktu",
     "period": "2026",
-    "generated_at": "08 Desember 2026, 10:39 WITA",
-    "source_updated_at": "06 Desember 2026, 11:14 WITA",
+    "generated_at": "09 Desember 2026, 11:07 WITA",
+    "source_updated_at": "08 Desember 2026, 16:12 WITA",
     "source": "parse-usulan-perpanjangan"
   },
   "records": [
@@ -1107,7 +1107,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "197202022025211096",
@@ -1230,12 +1230,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "197205262025212003",
@@ -3901,7 +3901,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "197608052025212011",
@@ -9538,12 +9538,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198101122025211119",
@@ -17288,16 +17288,16 @@
     {
       "nip": "198405272025212091",
       "nama": "BUTET HENNY MELINDA OUHANA",
-      "nama_berkas": "",
+      "nama_berkas": "Butet Henny Melinda Ouhana,SE",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMA NEGERI KALONDAMA",
       "jenjang": "SMA",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198405302025212089",
@@ -22655,7 +22655,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198604022025212039",
@@ -23458,12 +23458,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198607042025212077",
@@ -24033,7 +24033,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198608182025212000",
@@ -24369,7 +24369,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198609072025212122",
@@ -26260,12 +26260,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198702272025211156",
@@ -26787,7 +26787,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198703212025212092",
@@ -31160,7 +31160,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198712202025212157",
@@ -36591,12 +36591,12 @@
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198811042025212129",
@@ -40242,7 +40242,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198905262025211140",
@@ -42145,16 +42145,16 @@
     {
       "nip": "198908272025211157",
       "nama": "ASHARI QUSMANTO DONI PANDANGO",
-      "nama_berkas": "",
+      "nama_berkas": "Ashari Qusmanto Doni Pandango, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198908282025212041",
@@ -42494,7 +42494,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198909152025212046",
@@ -43382,7 +43382,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198911112025212223",
@@ -43466,7 +43466,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "198911202025212162",
@@ -44940,7 +44940,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199002232025211008",
@@ -47108,7 +47108,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199006232025212133",
@@ -47624,7 +47624,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199007232025212134",
@@ -54937,16 +54937,16 @@
     {
       "nip": "199109132025211152",
       "nama": "HERMAN LENDE",
-      "nama_berkas": "",
+      "nama_berkas": "Herman Lende,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199109152025211160",
@@ -56576,7 +56576,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199112202025212143",
@@ -60146,16 +60146,16 @@
     {
       "nip": "199207062025211176",
       "nama": "DANIEL UMBU LONDONG",
-      "nama_berkas": "",
+      "nama_berkas": "Daniel Umbu Londong, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199207072025211236",
@@ -64587,7 +64587,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199304102025211199",
@@ -66207,7 +66207,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199307222025212136",
@@ -69102,7 +69102,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199402042025212173",
@@ -71691,16 +71691,16 @@
     {
       "nip": "199407302025211116",
       "nama": "HAVIER UMBU LANDI",
-      "nama_berkas": "",
+      "nama_berkas": "Havier Umbu Landi, S.Pi",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199407312025211121",
@@ -73135,16 +73135,16 @@
     {
       "nip": "199410192025212150",
       "nama": "ELISABETH BORA",
-      "nama_berkas": "",
+      "nama_berkas": "Elisabeth Bora, S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199410192025212155",
@@ -75110,7 +75110,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199502282025212211",
@@ -75992,7 +75992,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199504172025212181",
@@ -80553,16 +80553,16 @@
     {
       "nip": "199602152025212136",
       "nama": "YESIKA BULU",
-      "nama_berkas": "",
+      "nama_berkas": "Yesika Bulu,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199602182025212128",
@@ -84811,7 +84811,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199612142025212141",
@@ -87185,7 +87185,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-24"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199707032025212155",
@@ -87246,16 +87246,16 @@
     {
       "nip": "199707162025212166",
       "nama": "LILIS KARLIA INA",
-      "nama_berkas": "",
+      "nama_berkas": "Lilis Karlia Ina, S.Pi",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199707182025212133",
@@ -87274,16 +87274,16 @@
     {
       "nip": "199707202025212156",
       "nama": "MERSIS SARI INA",
-      "nama_berkas": "",
+      "nama_berkas": "Mersis Sari Ina,S.Pd",
       "unit": "DINAS PENDIDIKAN DAN KEBUDAYAAN",
       "satuan_kerja": "SMKN 1 TANA RIGHU",
       "jenjang": "SMK",
-      "status": "not_submitted",
+      "status": "valid",
       "errors": [],
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": ""
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199707212025211037",
@@ -90657,7 +90657,7 @@
       "fixed_errors": [],
       "active_details": [],
       "fixed_details": [],
-      "received_on": "2026-11-26"
+      "received_on": "2026-12-08"
     },
     {
       "nip": "199807082025212132",
